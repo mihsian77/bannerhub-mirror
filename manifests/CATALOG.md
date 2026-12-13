@@ -2,7 +2,7 @@
 
 来源：`getAllComponentList` + `bannerhub-api` 的 `Components` release
 
-共 **701** 个文件，合计 **7.81 GB**。本表由 `tools/mirror.py --manifest` 生成，不要手改。
+共 **764** 个文件，合计 **8.38 GB**。本表由 `tools/mirror.py --manifest` 生成，不要手改。
 
 `资产名` 是 release 里实际的文件名，已从 md5 命名规范化为可读名；`官方文件名` 是 GameHub 目录/Release 里的原名，用于反查。
 
@@ -19,7 +19,7 @@
 | Wine / Proton 容器 | 5 | 1.18 GB |
 | 系统镜像（imagefs） | 8 | 1.37 GB |
 | 运行库安装包（msi / exe） | 14 | 0.31 GB |
-| 未索引的独有文件 | 31 | 0.87 GB |
+| 未索引的独有文件 | 94 | 1.45 GB |
 
 ## GPU 驱动（326）
 
@@ -746,38 +746,101 @@
 | （未索引）witcher32 |  | `witcher32.exe` | 0.1 MB |
 | （未索引）wuchang |  | `wuchang.exe` | 0.1 MB |
 
-## 未索引的独有文件（31）
+## 未索引的独有文件（94）
 
 | 名称 | 版本 | 资产名 | 大小 |
 | --- | --- | --- | ---: |
 | （未索引）02fc4d33b36a3cb6df08030962303405 |  | `02fc4d33b36a3cb6df08030962303405.tzst` | 1.1 MB |
+| （未索引）0361f932b29cf0b9b1a498a1cf711688 |  | `0361f932b29cf0b9b1a498a1cf711688.tzst` | 17.0 MB |
+| （未索引）04144f739f61543478cf43ecfe36b37d |  | `04144f739f61543478cf43ecfe36b37d.tzst` | 1.5 MB |
+| （未索引）05e4a7bef401f29b9415a6df12893843 |  | `05e4a7bef401f29b9415a6df12893843.tzst` | 23.1 MB |
 | （未索引）07e394725f9b3b93ed6727b23c7dc1e0 |  | `07e394725f9b3b93ed6727b23c7dc1e0.tzst` | 3.1 MB |
 | （未索引）09d2bd2947c16ba62f49db8bbfe4be6a |  | `09d2bd2947c16ba62f49db8bbfe4be6a.yml` | 0.0 MB |
+| （未索引）0a4157eac5f5a8a70bf6d4355470b799 |  | `0a4157eac5f5a8a70bf6d4355470b799.tzst` | 2.9 MB |
+| （未索引）0d418316410b4ed578e04db70f93a794 |  | `0d418316410b4ed578e04db70f93a794.tzst` | 2.6 MB |
+| （未索引）0fd1fbb64864f14c2be467c635076677 |  | `0fd1fbb64864f14c2be467c635076677.yml` | 0.0 MB |
 | （未索引）10e4cb165a42dd2a4416b7fbff687bc6 |  | `10e4cb165a42dd2a4416b7fbff687bc6.tzst` | 32.2 MB |
 | （未索引）12eb991ae410c381304b2e4ad346a8fc |  | `12eb991ae410c381304b2e4ad346a8fc.tzst` | 1.8 MB |
+| （未索引）1577d7fa978d2636f86f0ff7eb5dbb07 |  | `1577d7fa978d2636f86f0ff7eb5dbb07.yml` | 0.0 MB |
+| （未索引）168f014c11bcbe321b94a0b127a45f15 |  | `168f014c11bcbe321b94a0b127a45f15.yml` | 0.0 MB |
 | （未索引）19f1e3ed3fe6985953039820681faa0f.tar |  | `19f1e3ed3fe6985953039820681faa0f.tar.zst` | 251.4 MB |
+| （未索引）1bb103f14f8eab5bf2ae9b9d8fa09edd |  | `1bb103f14f8eab5bf2ae9b9d8fa09edd.yml` | 0.0 MB |
 | （未索引）216fccca808125c3c1eaf910cdbc32dd |  | `216fccca808125c3c1eaf910cdbc32dd.tzst` | 1.0 MB |
+| （未索引）252ba1eda4e1f3d4a509b8a56940d770 |  | `252ba1eda4e1f3d4a509b8a56940d770.yml` | 0.0 MB |
+| （未索引）256395291b284e10eef52e72e87ce266 |  | `256395291b284e10eef52e72e87ce266.tzst` | 17.0 MB |
+| （未索引）276ed2de970b46a0d2d7e25e992c5f66 |  | `276ed2de970b46a0d2d7e25e992c5f66.tzst` | 2.7 MB |
+| （未索引）2823fbd3bd6e4a2f57ff8fcfceb53905 |  | `2823fbd3bd6e4a2f57ff8fcfceb53905.tzst` | 2.7 MB |
+| （未索引）2a72b7d87e147cb6bad4295f4d4dfcf8 |  | `2a72b7d87e147cb6bad4295f4d4dfcf8.tzst` | 3.4 MB |
+| （未索引）2abca03d04f3ac078b9b678f547fe97c |  | `2abca03d04f3ac078b9b678f547fe97c.tzst` | 16.9 MB |
+| （未索引）2d1540b04cfb140fe4560229bb012e29 |  | `2d1540b04cfb140fe4560229bb012e29.tzst` | 0.0 MB |
+| （未索引）30adc0cf53a4870df2608208c6e28c57 |  | `30adc0cf53a4870df2608208c6e28c57.tzst` | 4.2 MB |
+| （未索引）31b1665c09af0aa2db63a95605079c7a |  | `31b1665c09af0aa2db63a95605079c7a.yml` | 0.0 MB |
+| （未索引）32c9f0b9ea2bfd6cbd8d31f76cff5a8e |  | `32c9f0b9ea2bfd6cbd8d31f76cff5a8e.zst` | 65.2 MB |
 | （未索引）3aaddd59e3a3d06948a441c3d34562ae |  | `3aaddd59e3a3d06948a441c3d34562ae.tzst` | 32.5 MB |
 | （未索引）3dcf8ebb7989c755a2c1ef9deef9074a |  | `3dcf8ebb7989c755a2c1ef9deef9074a.tzst` | 3.9 MB |
+| （未索引）3e2445aeffd8ab83a4dd4554bf23fb21 |  | `3e2445aeffd8ab83a4dd4554bf23fb21.tzst` | 6.1 MB |
 | （未索引）4b6f415713ea9c4307aac0d880f1cd39 |  | `4b6f415713ea9c4307aac0d880f1cd39.tzst` | 3.4 MB |
+| （未索引）4d7185a8689c0120db1e26fd8079f0da |  | `4d7185a8689c0120db1e26fd8079f0da.tzst` | 6.2 MB |
+| （未索引）50f490620f3f3742e0ae3759f94c4c74 |  | `50f490620f3f3742e0ae3759f94c4c74.yml` | 0.0 MB |
+| （未索引）54803ef3e9429133465d06510bc9da54 |  | `54803ef3e9429133465d06510bc9da54.yml` | 0.0 MB |
+| （未索引）5a07b8b4666d7c7b0fffb7d443657952 |  | `5a07b8b4666d7c7b0fffb7d443657952.yml` | 0.0 MB |
+| （未索引）5c000878752739b93e877f803af183a4 |  | `5c000878752739b93e877f803af183a4.yml` | 0.0 MB |
+| （未索引）5e80d242563a7664dc4777b1d941551f |  | `5e80d242563a7664dc4777b1d941551f.tzst` | 4.2 MB |
 | （未索引）6008bf7c3ced2cafda0d4cfeb89e4ca8 |  | `6008bf7c3ced2cafda0d4cfeb89e4ca8.tzst` | 1.3 MB |
+| （未索引）625a8012a5c86280a86b0b7cf8a52fc0 |  | `625a8012a5c86280a86b0b7cf8a52fc0.zst` | 2.2 MB |
+| （未索引）627712bcb44775e8760b944bcf235e44 |  | `627712bcb44775e8760b944bcf235e44.yml` | 0.0 MB |
 | （未索引）6356a8a6906189edd93b4d401cc9b1ec |  | `6356a8a6906189edd93b4d401cc9b1ec.tzst` | 2.3 MB |
 | （未索引）661567241b404c1aa900eca56a7df237 |  | `661567241b404c1aa900eca56a7df237.tzst` | 4.1 MB |
+| （未索引）66a7b893c7e2abf1d42915b91f5d39f8 |  | `66a7b893c7e2abf1d42915b91f5d39f8.tzst` | 16.3 MB |
 | （未索引）6dcb13706c9c7720b074ee020ce39bbc |  | `6dcb13706c9c7720b074ee020ce39bbc.tzst` | 3.9 MB |
 | （未索引）6f41b9c15b5bc97a0365b65da2b7545f |  | `6f41b9c15b5bc97a0365b65da2b7545f.tzst` | 3.9 MB |
+| （未索引）71c7fad2c65bb2734db62fbe54739005 |  | `71c7fad2c65bb2734db62fbe54739005.tzst` | 0.0 MB |
+| （未索引）74a45569aaba9c7d5da229055862e190 |  | `74a45569aaba9c7d5da229055862e190.tzst` | 2.6 MB |
 | （未索引）751b2ec403b86ddd7357206f7a85b301 |  | `751b2ec403b86ddd7357206f7a85b301.tzst` | 4.1 MB |
 | （未索引）758f0f8dbdb9935a261ca0730f119540 |  | `758f0f8dbdb9935a261ca0730f119540.tzst` | 110.1 MB |
+| （未索引）77b60353104f0a76ce417a4279c146a2 |  | `77b60353104f0a76ce417a4279c146a2.yml` | 0.0 MB |
+| （未索引）79680c4d651bca3d2bc449de74be73bd |  | `79680c4d651bca3d2bc449de74be73bd.tzst` | 9.3 MB |
+| （未索引）7ad94938257eca0301d040da644f85db |  | `7ad94938257eca0301d040da644f85db.tzst` | 1.6 MB |
+| （未索引）7ba0226442f2f3515ed1e30d65113a11 |  | `7ba0226442f2f3515ed1e30d65113a11.yml` | 0.0 MB |
 | （未索引）83de62e6a0fa71012277af53efc106d5 |  | `83de62e6a0fa71012277af53efc106d5.tzst` | 3.1 MB |
+| （未索引）841adb2098ad42554175930be55c19e7 |  | `841adb2098ad42554175930be55c19e7.tzst` | 1.7 MB |
+| （未索引）845b18763259b592e585d3fcd5985f2a |  | `845b18763259b592e585d3fcd5985f2a.yml` | 0.0 MB |
+| （未索引）8bdb7498fca6847ce3c0bf5b9e0903fb |  | `8bdb7498fca6847ce3c0bf5b9e0903fb.zst` | 61.7 MB |
+| （未索引）8d6c1b83593ddbd183d6bc9e46e22659 |  | `8d6c1b83593ddbd183d6bc9e46e22659.yml` | 0.0 MB |
 | （未索引）921541b01204c6f0ddbb36426991dcbb |  | `921541b01204c6f0ddbb36426991dcbb.tzst` | 3.2 MB |
+| （未索引）9629d1a43948e317a37fcbe8e6810eae |  | `9629d1a43948e317a37fcbe8e6810eae.yml` | 0.0 MB |
+| （未索引）971723b7f76370b22fa492abf3bb22f7 |  | `971723b7f76370b22fa492abf3bb22f7.tzst` | 2.5 MB |
+| （未索引）a25cf0c34e07e1e13eb39cd5f16ed6ea |  | `a25cf0c34e07e1e13eb39cd5f16ed6ea.tzst` | 6.2 MB |
 | （未索引）a408473ba1386cf39e15a7bb1b59827a |  | `a408473ba1386cf39e15a7bb1b59827a.yml` | 0.0 MB |
+| （未索引）a9b7a04b7efb9c5bd895508ddbcbc35a |  | `a9b7a04b7efb9c5bd895508ddbcbc35a.yml` | 0.0 MB |
 | （未索引）ae9d3f0c04341ac4fbb933f1ce4b6409 |  | `ae9d3f0c04341ac4fbb933f1ce4b6409.tzst` | 4.0 MB |
+| （未索引）b05b9f15d7afa573d7a552fa875f16c0 |  | `b05b9f15d7afa573d7a552fa875f16c0.yml` | 0.0 MB |
+| （未索引）b08e1213f4d112f123300bc72b251032 |  | `b08e1213f4d112f123300bc72b251032.tzst` | 5.3 MB |
+| （未索引）b0e30f3f6e49b731350b1130cfd0a2c4 |  | `b0e30f3f6e49b731350b1130cfd0a2c4.tzst` | 1.7 MB |
+| （未索引）b426c8cb5591ff27c2d6fd574c4e2ea4 |  | `b426c8cb5591ff27c2d6fd574c4e2ea4.yml` | 0.0 MB |
+| （未索引）b4917c9b2fbff08788f034984aa13be9 |  | `b4917c9b2fbff08788f034984aa13be9.yml` | 0.0 MB |
+| （未索引）b53b60ef2b622928312e3248ca011ed5 |  | `b53b60ef2b622928312e3248ca011ed5.tzst` | 17.0 MB |
 | （未索引）ba326af580d815be7706aaa7cc9dcb07 |  | `ba326af580d815be7706aaa7cc9dcb07.tzst` | 2.8 MB |
+| （未索引）ba48e1219c92a9c033ec180452bfba03 |  | `ba48e1219c92a9c033ec180452bfba03.tzst` | 2.6 MB |
 | （未索引）base |  | `base-2.tzst` | 40.6 MB |
+| （未索引）bceef735f9032dbbe9d43925f009c448 |  | `bceef735f9032dbbe9d43925f009c448.tzst` | 3.7 MB |
+| （未索引）c14f7f292cbf26a72d396a4964073761 |  | `c14f7f292cbf26a72d396a4964073761.tzst` | 3.5 MB |
+| （未索引）c26a72d4184c7cdbe8f0405476c68693 |  | `c26a72d4184c7cdbe8f0405476c68693.yml` | 0.0 MB |
+| （未索引）c69f7622cc34c89de2a3b1a7a327dbc8 |  | `c69f7622cc34c89de2a3b1a7a327dbc8.tzst` | 2.3 MB |
+| （未索引）d085ed8f78c1c46e517540e35a1df4d1 |  | `d085ed8f78c1c46e517540e35a1df4d1.zst` | 201.3 MB |
 | （未索引）d0e394c76706ba40b2629034d954488c |  | `d0e394c76706ba40b2629034d954488c.tzst` | 4.1 MB |
 | （未索引）d2e7dd0f3bd35199e88f0650bbb85865 |  | `d2e7dd0f3bd35199e88f0650bbb85865.tzst` | 32.4 MB |
+| （未索引）d642acc1d91d2df57e948565971be035 |  | `d642acc1d91d2df57e948565971be035.tzst` | 16.8 MB |
+| （未索引）d89906063cedc8ce74b4bac9b69b6d0d |  | `d89906063cedc8ce74b4bac9b69b6d0d.tzst` | 17.0 MB |
+| （未索引）e12aa046e7431fe715396ce673c66437 |  | `e12aa046e7431fe715396ce673c66437.tzst` | 16.8 MB |
 | （未索引）e31b0c0ee0057dfc45dd22652d494f12 |  | `e31b0c0ee0057dfc45dd22652d494f12.tzst` | 1.0 MB |
+| （未索引）e39248833a960343e110658eb25c5cdd |  | `e39248833a960343e110658eb25c5cdd.yml` | 0.0 MB |
 | （未索引）ebec1d246c1562afe352a7b444d97dce |  | `ebec1d246c1562afe352a7b444d97dce.tzst` | 31.0 MB |
 | （未索引）ef393d5ce13119bcd23a4aede9e23b67.tar |  | `ef393d5ce13119bcd23a4aede9e23b67.tar.zst` | 252.7 MB |
+| （未索引）f0c5636eb84792e347782f65531d7fdb |  | `f0c5636eb84792e347782f65531d7fdb.tzst` | 3.1 MB |
+| （未索引）f143e8dc11863cd422d461dd1bce5c16 |  | `f143e8dc11863cd422d461dd1bce5c16.yml` | 0.0 MB |
 | （未索引）f5a5de984166acf774eb0771a56e4deb |  | `f5a5de984166acf774eb0771a56e4deb.tzst` | 2.8 MB |
 | （未索引）f71af255a6cd68348da825dcd698df76 |  | `f71af255a6cd68348da825dcd698df76.tzst` | 32.3 MB |
+| （未索引）f805aec3340c49251fa2928061176809 |  | `f805aec3340c49251fa2928061176809.tzst` | 0.1 MB |
 | （未索引）f855339e3d05b3824538c462548c06c3 |  | `f855339e3d05b3824538c462548c06c3.tzst` | 4.0 MB |
+| （未索引）fd5b023b82aac7fd6c900e97765d626d |  | `fd5b023b82aac7fd6c900e97765d626d.yml` | 0.0 MB |
